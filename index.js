@@ -12,7 +12,7 @@ app.get('/twitter', (req, res) => {
 })
 
 app.get('/login', (req,res)=>{
-    res.send('<h1>please login at chai aur code</h1>')
+    res.send('<h1>please login on chai aur code</h1>')
 })
 
 app.listen(process.env.PORT, () => {
